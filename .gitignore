@@ -1,0 +1,26 @@
+# 日志与快照输出
+*.log
+snapshot-*.txt
+quick-check-output.txt
+
+# 环境变量与密钥
+.env
+.env.local
+*.pem
+*.key
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 备份文件
+*.bak
+*.orig
